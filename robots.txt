@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /preview.html
+Disallow: /comparison.html
+
+Sitemap: https://www.stage-hair.de/sitemap.xml
